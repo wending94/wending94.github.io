@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Wending Yan">
+<meta name="description" content="Wending Yan's research in computer vision, image and video restoration, optical flow, and scene understanding in adverse weather.">
+<title>Wending Yan</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192932;--text:#394952;--link:#126558;--line:#dce3e2;--muted:#536369}
+body{background:white;color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"Microsoft YaHei",sans-serif;margin:0}
+main{width:min(850px,88%);margin:0 auto;padding:clamp(36px,6vw,80px) 0 80px}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+h1{font-size:clamp(39px,5vw,56px);line-height:1.12;letter-spacing:-.04em}
+h2{font-size:32px;line-height:1.3;letter-spacing:-.025em;margin:46px 0 13px}
+h3{font-size:24px;color:var(--link);line-height:1.2;font-variant-numeric:lining-nums}
+a,button{color:var(--link);text-decoration:none;text-underline-offset:4px}
+a:hover,button:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--link);outline-offset:4px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+button{background:transparent;border:0;padding:8px 0;font:inherit;font-size:14px;cursor:pointer;display:none}
+html[lang="en"] .zh,html[lang="zh-CN"] .en{display:none}
+.intro{margin:18px 0 16px;max-width:790px;color:var(--text);font-size:17px;line-height:1.7}
+.intro.zh{line-height:1.95}
+nav{display:flex;gap:22px;font-size:15px;font-weight:600;flex-wrap:wrap}
+nav a::after{content:"↗";font-weight:400;font-size:.9em;margin-left:4px}
+section{display:grid;grid-template-columns:96px 1fr;border-top:1px solid var(--line);padding:26px 0 30px}
+article{break-inside:avoid}
+article+article{margin-top:23px}
+h4{font-size:18px;font-weight:600;line-height:1.42;letter-spacing:-.013em;text-wrap:pretty}
+h4 a{color:#153955}
+h4 a:hover{color:var(--link)}
+article p{font-size:15px;color:var(--text);margin:5px 0 2px}
+strong{font-weight:650;color:var(--ink)}
+.venue{font-size:14px;color:var(--muted)}
+.venue a{margin-left:12px;font-size:13px;font-weight:600}
+@media(max-width:640px){
+ main{width:89%;padding-bottom:30px}
+ .intro{font-size:16px}
+ section{display:block;padding:19px 0 25px}
+ h2{font-size:28px;margin-top:36px}
+ h3{font-size:22px;margin-bottom:15px}
+ h4{font-size:17px}
+ article p{font-size:14px}
+}
+@media print{button{display:none!important}main{width:100%;padding:0}h3{break-after:avoid}section{display:block}h3{margin-bottom:12px}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Wending Yan</h1>
+    <button type="button" id="language" lang="zh-CN">中文</button>
+  </header>
+  <p class="intro en">I work on computer vision in rain, fog, and low light. My research focuses on image and video restoration, optical flow estimation, and semantic segmentation.</p>
+  <p class="intro zh" lang="zh-CN">我的研究方向是计算机视觉，主要关注雨、雾和弱光环境下的图像与视频复原、光流估计和场景理解。</p>
+  <nav>
+    <a href="https://dblp.org/pid/262/3827.html">DBLP</a>
+    <a href="https://orcid.org/0000-0001-5993-8405">ORCID</a>
+    <a href="https://github.com/wending94">GitHub</a>
+  </nav>
+  <h2><span class="en">Publications</span><span class="zh" lang="zh-CN">论文列表</span></h2>
+  <section aria-labelledby="y2026">
+    <h3 id="y2026">2026</h3>
+    <div>
+      <article>
+        <h4><a href="https://doi.org/10.1016/j.patcog.2026.114082">Semi-supervised nighttime pedestrian tracking via dual teachers and VLM-guided semantic enhancement</a></h4>
+        <p>Dingzhong Cai, <strong>Wending Yan</strong>, Chunrong Hua, Yan Huang, Dawei Dong, Imdad Ullah Khan, Bing Yan</p>
+        <div class="venue"><em>Pattern Recognition</em></div>
+      </article>
+      <article>
+        <h4><a href="https://arxiv.org/abs/2604.09511">RIRF: Reasoning Image Restoration Framework</a></h4>
+        <p><strong>Wending Yan</strong>, Rongkai Zhang, Kaihua Tang, Yu Cheng, Qiankun Liu</p>
+        <div class="venue"><em>arXiv</em></div>
+      </article>
+      <article>
+        <h4><a href="https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Li_NTIRE_2026_The_Second_Challenge_on_Day_and_Night_Raindrop_CVPRW_2026_paper.html">NTIRE 2026 The Second Challenge on Day and Night Raindrop Removal for Dual-Focused Images: Methods and Results</a></h4>
+        <p>Xin Li, Yeying Jin, Suhang Yao, Beibei Lin, Zhaoxin Fan, <strong>Wending Yan</strong>, et al.</p>
+        <div class="venue"><em>CVPR Workshops · NTIRE</em></div>
+      </article>
+    </div>
+  </section>
+  <section aria-labelledby="y2025">
+    <h3 id="y2025">2025</h3>
+    <div>
+      <article>
+        <h4><a href="https://arxiv.org/abs/2409.17001">Adverse Weather Optical Flow: Cumulative Homogeneous-Heterogeneous Adaptation</a></h4>
+        <p>Hanyu Zhou, Yi Chang, Zhiwei Shi, <strong>Wending Yan</strong>, Gang Chen, Yonghong Tian, Luxin Yan</p>
+        <div class="venue"><em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em> <a href="https://doi.org/10.1109/tpami.2024.3466241">DOI</a></div>
+      </article>
+      <article>
+        <h4><a href="https://arxiv.org/abs/2403.07408">NightHaze: Nighttime Image Dehazing via Self-Prior Learning</a></h4>
+        <p>Beibei Lin, Yeying Jin, <strong>Wending Yan</strong>, Wei Ye, Yuan Yuan, Robby T. Tan</p>
+        <div class="venue"><em>AAAI</em> <a href="https://doi.org/10.1609/aaai.v39i5.32553">DOI</a></div>
+      </article>
+      <article>
+        <h4><a href="https://ojs.aaai.org/index.php/AAAI/article/download/33006/35161">Semantic Segmentation on Raindrop Degraded Images Using Two-Stage Dual Teacher-Student Learning</a></h4>
+        <p>Xin Yang, <strong>Wending Yan</strong>, Yuan Yuan, Michael Bi Mi, Robby T. Tan</p>
+        <div class="venue"><em>AAAI</em> <a href="https://doi.org/10.1609/aaai.v39i9.33006">DOI</a></div>
+      </article>
+    </div>
+  </section>
+  <section aria-labelledby="y2024">
+    <h3 id="y2024">2024</h3>
+    <div>
+      <article>
+        <h4><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/fed6d142d12b2f8c031615cc8fd50893-Abstract-Conference.html">End-to-End Video Semantic Segmentation in Adverse Weather using Fusion Blocks and Temporal-Spatial Teacher-Student Learning</a></h4>
+        <p>Xin Yang, <strong>Wending Yan</strong>, Michael Bi Mi, Yuan Yuan, Robby T. Tan</p>
+        <div class="venue"><em>NeurIPS</em></div>
+      </article>
+      <article>
+        <h4><a href="https://doi.org/10.1007/978-3-031-73113-6_8">Dual-Rain: Video Rain Removal Using Assertive and Gentle Teachers</a></h4>
+        <p>Tingting Chen, Beibei Lin, Yeying Jin, <strong>Wending Yan</strong>, Wei Ye, Yuan Yuan, Robby T. Tan</p>
+        <div class="venue"><em>ECCV</em></div>
+      </article>
+      <article>
+        <h4><a href="https://arxiv.org/abs/2401.17642">Exploring the Common Appearance-Boundary Adaptation for Nighttime Optical Flow</a></h4>
+        <p>Hanyu Zhou, Yi Chang, Haoyue Liu, <strong>Wending Yan</strong>, Yuxing Duan, Zhiwei Shi, Luxin Yan</p>
+        <div class="venue"><em>ICLR</em></div>
+      </article>
+      <article>
+        <h4><a href="https://arxiv.org/abs/2401.00729">NightRain: Nighttime Video Deraining via Adaptive-Rain-Removal and Adaptive-Correction</a></h4>
+        <p>Beibei Lin, Yeying Jin, <strong>Wending Yan</strong>, Wei Ye, Yuan Yuan, Shunli Zhang, Robby T. Tan</p>
+        <div class="venue"><em>AAAI</em> <a href="https://doi.org/10.1609/aaai.v38i4.28124">DOI</a></div>
+      </article>
+      <article>
+        <h4><a href="https://arxiv.org/abs/2401.07459">Semantic Segmentation in Multiple Adverse Weather Conditions with Domain Knowledge Retention</a></h4>
+        <p>Xin Yang, <strong>Wending Yan</strong>, Yuan Yuan, Michael Bi Mi, Robby T. Tan</p>
+        <div class="venue"><em>AAAI</em> <a href="https://doi.org/10.1609/aaai.v38i7.28477">DOI</a></div>
+      </article>
+    </div>
+  </section>
+  <section aria-labelledby="y2023">
+    <h3 id="y2023">2023</h3>
+    <div>
+      <article>
+        <h4><a href="https://doi.org/10.1109/tai.2022.3221064">Optical Flow Estimation in Dense Foggy Scenes With Domain-Adaptive Networks</a></h4>
+        <p><strong>Wending Yan</strong>, Aashish Sharma, Robby T. Tan</p>
+        <div class="venue"><em>IEEE Transactions on Artificial Intelligence</em> <a href="https://github.com/wending94/Optical-Flow-Estimation-in-Dense-Foggy-Scenes-with-Domain-Adaptive-Networks"><span class="en">Code</span><span class="zh" lang="zh-CN">代码</span></a></div>
+      </article>
+      <article>
+        <h4><a href="https://arxiv.org/abs/2303.07564">Unsupervised Cumulative Domain Adaptation for Foggy Scene Optical Flow</a></h4>
+        <p>Hanyu Zhou, Yi Chang, <strong>Wending Yan</strong>, Luxin Yan</p>
+        <div class="venue"><em>CVPR</em> <a href="https://doi.org/10.1109/cvpr52729.2023.00923">DOI</a></div>
+      </article>
+      <article>
+        <h4><a href="https://arxiv.org/abs/2308.01738">Enhancing Visibility in Nighttime Haze Images Using Guided APSF and Gradient Adaptive Convolution</a></h4>
+        <p>Yeying Jin, Beibei Lin, <strong>Wending Yan</strong>, Yuan Yuan, Wei Ye, Robby T. Tan</p>
+        <div class="venue"><em>ACM Multimedia</em></div>
+      </article>
+    </div>
+  </section>
+  <section aria-labelledby="y2022">
+    <h3 id="y2022">2022</h3>
+    <div>
+      <article>
+        <h4><a href="https://arxiv.org/abs/2205.14574">Feature-Aligned Video Raindrop Removal With Temporal Constraints</a></h4>
+        <p><strong>Wending Yan</strong>, Lu Xu, Wenhan Yang, Robby T. Tan</p>
+        <div class="venue"><em>IEEE Transactions on Image Processing</em> <a href="https://doi.org/10.1109/tip.2022.3170726">DOI</a></div>
+      </article>
+      <article>
+        <h4><a href="https://arxiv.org/abs/2210.03061">Structure Representation Network and Uncertainty Feedback Learning for Dense Non-uniform Fog Removal</a></h4>
+        <p>Yeying Jin, <strong>Wending Yan</strong>, Wenhan Yang, Robby T. Tan</p>
+        <div class="venue"><em>ACCV</em> <a href="https://doi.org/10.1007/978-3-031-26313-2_10">DOI</a></div>
+      </article>
+    </div>
+  </section>
+  <section aria-labelledby="y2021">
+    <h3 id="y2021">2021</h3>
+    <div>
+      <article>
+        <h4><a href="https://openaccess.thecvf.com/content/CVPR2021/html/Yan_Self-Aligned_Video_Deraining_With_Transmission-Depth_Consistency_CVPR_2021_paper.html">Self-Aligned Video Deraining with Transmission-Depth Consistency</a></h4>
+        <p><strong>Wending Yan</strong>, Robby T. Tan, Wenhan Yang, Dengxin Dai</p>
+        <div class="venue"><em>CVPR</em> <a href="https://doi.org/10.1109/cvpr46437.2021.01179">DOI</a> <a href="https://github.com/wending94/Self-Aligned-Video-Deraining-with-Transmission-Depth-Consistency"><span class="en">Code</span><span class="zh" lang="zh-CN">代码</span></a></div>
+      </article>
+    </div>
+  </section>
+  <section aria-labelledby="y2020">
+    <h3 id="y2020">2020</h3>
+    <div>
+      <article>
+        <h4><a href="https://doi.org/10.1007/978-3-030-58610-2_28">Nighttime Defogging Using High-Low Frequency Decomposition and Grayscale-Color Networks</a></h4>
+        <p><strong>Wending Yan</strong>, Robby T. Tan, Dengxin Dai</p>
+        <div class="venue"><em>ECCV</em></div>
+      </article>
+      <article>
+        <h4><a href="https://arxiv.org/abs/2004.01905">Optical Flow in Dense Foggy Scenes Using Semi-Supervised Learning</a></h4>
+        <p><strong>Wending Yan</strong>, Aashish Sharma, Robby T. Tan</p>
+        <div class="venue"><em>CVPR</em> <a href="https://doi.org/10.1109/cvpr42600.2020.01327">DOI</a></div>
+      </article>
+    </div>
+  </section>
+  <section aria-labelledby="y2019">
+    <h3 id="y2019">2019</h3>
+    <div>
+      <article>
+        <h4><a href="https://openaccess.thecvf.com/content_ICCV_2019/html/Cheng_Occlusion-Aware_Networks_for_3D_Human_Pose_Estimation_in_Video_ICCV_2019_paper.html">Occlusion-Aware Networks for 3D Human Pose Estimation in Video</a></h4>
+        <p>Yu Cheng, Bo Yang, Bo Wang, <strong>Wending Yan</strong>, Robby T. Tan</p>
+        <div class="venue"><em>ICCV</em> <a href="https://doi.org/10.1109/iccv.2019.00081">DOI</a></div>
+      </article>
+    </div>
+  </section>
+</main>
+<script>
+const button = document.getElementById('language');
+function setLanguage(zh) {
+  document.documentElement.lang = zh ? 'zh-CN' : 'en';
+  button.lang = zh ? 'en' : 'zh-CN';
+  button.textContent = zh ? 'English' : '中文';
+}
+button.style.display = 'block';
+button.onclick = () => {
+  setLanguage(document.documentElement.lang === 'en');
+  try {localStorage.setItem('lang',document.documentElement.lang)} catch {}
+};
+try {setLanguage(localStorage.getItem('lang') === 'zh-CN')} catch {}
+</script>
+</body>
+</html>
+
